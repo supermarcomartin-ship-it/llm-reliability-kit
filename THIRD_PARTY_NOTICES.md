@@ -1,0 +1,2 @@
+# Third-party notices
+Runtime packages bundled: none. The portable zipapp requires a separately installed Python runtime and does not redistribute it. Python standard-library licensing is as supplied by the user's Python distribution. Build tooling (setuptools/wheel) is used only locally to create the wheel and is not bundled as an application dependency. GitHub Actions checkout is referenced in candidate CI by exact official commit, not bundled. LICENSE is the unmodified Apache 2.0 text; project attribution is in NOTICE. No proprietary sources or datasets bundled.

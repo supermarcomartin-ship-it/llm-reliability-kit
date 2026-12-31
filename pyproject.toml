@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-reliability-kit"
+version = "0.1.1"
+description = "Provider-neutral deterministic task contracts, checkpointing and evidence validation for LLM workflows"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Software Development :: Quality Assurance"]
+
+[project.scripts]
+llm-reliability-kit = "reliability_kit.core:main"
+llm-reliability-kit-gui = "reliability_kit.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["reliability_kit*"]

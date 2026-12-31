@@ -1,0 +1,8 @@
+{
+  "format": "llrk-minimal-component-inventory-v1",
+  "application": {"name":"llm-reliability-kit","version":"0.1.1","license":"Apache-2.0"},
+  "runtime": {"python":">=3.10 (separately supplied, not bundled)","third_party_python_dependencies":[]},
+  "build_only": {"observed_python":"3.12.16","setuptools":"84.2.1","wheel":"0.48.0"},
+  "ci_only": [{"name":"actions/checkout","version":"v7.0.1","commit":"3d3c42e5aac5ba805825da76410c181273ba90b1"}],
+  "note":"Inventory, not a certified vulnerability or license audit."
+}
