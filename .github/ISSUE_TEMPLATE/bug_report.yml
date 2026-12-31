@@ -1,0 +1,20 @@
+name: Reliability bug
+description: Report a reproducible failure with synthetic data
+title: "[Bug]: "
+body:
+  - type: textarea
+    attributes:
+      label: Expected and observed behavior
+      description: Include version, operating system and actual outcome; do not include secrets or private data.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Minimal reproducer
+      description: Provide a synthetic contract/fixture or exact steps.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Impact and verification
+      description: Explain false accept/reject, duplicate work, checkpoint or portability impact.
