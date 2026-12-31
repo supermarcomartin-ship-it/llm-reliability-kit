@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "route": {
+    "provider": "offline-fixture",
+    "model": "synthetic",
+    "configuration_id": "demo-v1"
+  },
+  "max_attempts": 3,
+  "max_run_seconds": 300,
+  "tasks": [
+    {
+      "id": "extract",
+      "instructions": "Extract only fields from synthetic invoice. Decimal totals must equal source.",
+      "inputs": {
+        "invoice.json": "f49328d5ecd9fc1d9c1d099845f87a0d881ca3a8fed5865656a98cb595ad4546"
+      },
+      "outputs": {
+        "result.json": {
+          "format": "json",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string"
+              },
+              "total": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "currency",
+              "date",
+              "total"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "rules": [
+        {
+          "kind": "equals_input",
+          "input": "invoice.json",
+          "input_pointer": "/id",
+          "output": "result.json",
+          "output_pointer": "/id"
+        },
+        {
+          "kind": "equals_input",
+          "input": "invoice.json",
+          "input_pointer": "/currency",
+          "output": "result.json",
+          "output_pointer": "/currency"
+        },
+        {
+          "kind": "equals_input",
+          "input": "invoice.json",
+          "input_pointer": "/date",
+          "output": "result.json",
+          "output_pointer": "/date"
+        },
+        {
+          "kind": "sum_input_items",
+          "input": "invoice.json",
+          "input_pointer": "/items",
+          "item_pointer": "/line_total",
+          "output": "result.json",
+          "output_pointer": "/total"
+        }
+      ]
+    }
+  ]
+}
