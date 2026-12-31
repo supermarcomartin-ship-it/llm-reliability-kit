@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "route": {
+    "provider": "offline-fixture",
+    "model": "synthetic",
+    "configuration_id": "demo-v1"
+  },
+  "max_attempts": 3,
+  "max_run_seconds": 300,
+  "tasks": [
+    {
+      "id": "owner-gate",
+      "instructions": "Requires new owner approval; do not invent it.",
+      "outputs": {
+        "receipt.json": {
+          "format": "json",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "approved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "approved"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    {
+      "id": "dependent-install",
+      "instructions": "Only after authentic gate is PASS; demo must not call this.",
+      "depends_on": [
+        "owner-gate"
+      ],
+      "outputs": {
+        "install.json": {
+          "format": "json",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "installed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "installed"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    {
+      "id": "clean",
+      "instructions": "Clean the declared synthetic CSV.",
+      "inputs": {
+        "rows.csv": "a07ece0d9e61bc6ee57d00f2920003a18d07d92d2e26d223fb099efec920819f"
+      },
+      "outputs": {
+        "clean.json": {
+          "format": "json",
+          "sha256": "2ee49b4af6c55addaf626d371ff52b6275b2b58664d0778ee88ec9b3436002d6"
+        }
+      }
+    },
+    {
+      "id": "classify",
+      "instructions": "Classify verified clean rows. Retry once only on incomplete output.",
+      "depends_on": [
+        "clean"
+      ],
+      "max_attempts": 2,
+      "outputs": {
+        "classify.json": {
+          "format": "json",
+          "sha256": "255ad7dcb787ce1be6bba24d672d652a2716af9fd2b16e33e93761af9fd685d7"
+        }
+      }
+    },
+    {
+      "id": "export",
+      "instructions": "Export verified classification as CSV.",
+      "depends_on": [
+        "classify"
+      ],
+      "outputs": {
+        "summary.csv": {
+          "format": "text",
+          "sha256": "a112a7591f8399227eb43fadcdfe3e40163348f4b9bec17a75dac9f690ed2045"
+        }
+      }
+    }
+  ]
+}
