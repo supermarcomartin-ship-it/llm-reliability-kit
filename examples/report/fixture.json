@@ -1,0 +1,16 @@
+{
+  "calculate": [
+    {
+      "outputs": {
+        "metrics-output.json": "{\n  \"period\": \"Q3 2026\",\n  \"total\": 21\n}\n"
+      }
+    }
+  ],
+  "render": [
+    {
+      "outputs": {
+        "report.md": "# Demonstration report\n\nQ3 2026: **21** records.\n\nSource: metrics.json (synthetic).\n"
+      }
+    }
+  ]
+}
