@@ -1,0 +1,13 @@
+{
+  "id": "DEMO-001",
+  "currency": "USD",
+  "date": "2026-12-01",
+  "items": [
+    {
+      "line_total": "10.25"
+    },
+    {
+      "line_total": "5.25"
+    }
+  ]
+}
