@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "route": {
+    "provider": "offline-fixture",
+    "model": "synthetic",
+    "configuration_id": "demo-v1"
+  },
+  "max_attempts": 3,
+  "max_run_seconds": 300,
+  "tasks": [
+    {
+      "id": "calculate",
+      "instructions": "Verify total against synthetic data.",
+      "inputs": {
+        "metrics.json": "a346b6bb6973d2eb3988946e4f399680fd91eecba620c1d7ef4180f5501a7750"
+      },
+      "outputs": {
+        "metrics-output.json": {
+          "format": "json",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "period": {
+                "type": "string"
+              },
+              "total": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "period",
+              "total"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "rules": [
+        {
+          "kind": "equals_input",
+          "input": "metrics.json",
+          "input_pointer": "/period",
+          "output": "metrics-output.json",
+          "output_pointer": "/period"
+        },
+        {
+          "kind": "sum_input_items",
+          "input": "metrics.json",
+          "input_pointer": "/regions",
+          "item_pointer": "/count",
+          "output": "metrics-output.json",
+          "output_pointer": "/total"
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "instructions": "Render the verified data into a report without new claims.",
+      "depends_on": [
+        "calculate"
+      ],
+      "outputs": {
+        "report.md": {
+          "format": "text",
+          "sha256": "5ebfed8a3e7c9bbb4f92a35963c58c83b4e9eda8afe456f9182d0c4765bb59f7"
+        }
+      }
+    }
+  ]
+}
