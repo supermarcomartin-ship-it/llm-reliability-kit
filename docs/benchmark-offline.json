@@ -1,0 +1,22 @@
+{
+  "fixture_only": true,
+  "model_calls": 0,
+  "repetitions_per_scenario": 10,
+  "samples": 80,
+  "baseline_definition": "Any nonempty proposed outputs accepted without validation; not a measured LLM.",
+  "baseline_false_accepts": 60,
+  "kit_false_accepts": 0,
+  "baseline_false_rejects": 0,
+  "kit_false_rejects": 0,
+  "kit_pass": 10,
+  "kit_total_attempts": 90,
+  "latency_ms": {
+    "p50": 0.925,
+    "p95": 1.726
+  },
+  "replay_latency_ms": {
+    "samples": 10,
+    "p50": 0.908,
+    "p95": 2.048
+  }
+}

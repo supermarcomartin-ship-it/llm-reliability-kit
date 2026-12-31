@@ -1,0 +1,73 @@
+{
+  "invoice": {
+    "exit": 0,
+    "counts": {
+      "BLOCKED": 0,
+      "PASS": 1,
+      "PENDING": 0,
+      "RUNNING": 0,
+      "SKIPPED_DEP": 0
+    },
+    "attempts": 1
+  },
+  "report": {
+    "exit": 0,
+    "counts": {
+      "BLOCKED": 0,
+      "PASS": 2,
+      "PENDING": 0,
+      "RUNNING": 0,
+      "SKIPPED_DEP": 0
+    },
+    "attempts": 2
+  },
+  "queue": {
+    "exit": 2,
+    "counts": {
+      "BLOCKED": 1,
+      "PASS": 3,
+      "PENDING": 0,
+      "RUNNING": 0,
+      "SKIPPED_DEP": 1
+    },
+    "attempts": 5
+  },
+  "queue_requeue": {
+    "exit": 0,
+    "counts": {
+      "BLOCKED": 0,
+      "PASS": 5,
+      "PENDING": 0,
+      "RUNNING": 0,
+      "SKIPPED_DEP": 0
+    },
+    "attempts": 7,
+    "independent_receipt_unchanged": true
+  },
+  "zipapp_precision_mismatch": {
+    "exit": 2,
+    "reason": "source_ground_truth_mismatch",
+    "all_pass": false
+  },
+  "zipapp_exact_precision": {
+    "exit": 0,
+    "reason": "verified_artifact",
+    "all_pass": true
+  },
+  "wheel_precision_mismatch": {
+    "exit": 2,
+    "reason": "source_ground_truth_mismatch",
+    "all_pass": false
+  },
+  "wheel_exact_precision": {
+    "exit": 0,
+    "reason": "verified_artifact",
+    "all_pass": true
+  },
+  "zipapp_gui_entrypoint": {
+    "local_http_get": 200,
+    "visual_render": "UNVERIFIED"
+  },
+  "verified_platform": "cloud Linux Python 3.12.16",
+  "native_windows_mac_installers": "HOLD"
+}

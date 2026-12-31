@@ -1,0 +1,50 @@
+test_adapter_mutation_does_not_change_trusted_schema (test_core.CoreTests.test_adapter_mutation_does_not_change_trusted_schema) ... ok
+test_builtin_action_default_off (test_core.CoreTests.test_builtin_action_default_off) ... ok
+test_builtin_action_explicit_opt_in (test_core.CoreTests.test_builtin_action_explicit_opt_in) ... ok
+test_changed_adapter_refused (test_core.CoreTests.test_changed_adapter_refused) ... ok
+test_changed_contract_refused (test_core.CoreTests.test_changed_contract_refused) ... ok
+test_cli_real_demo_and_idempotency (test_core.CoreTests.test_cli_real_demo_and_idempotency) ... ok
+test_concurrent_run_lock (test_core.CoreTests.test_concurrent_run_lock) ... ok
+test_crash_after_atomic_publish_recovers_receipt (test_core.CoreTests.test_crash_after_atomic_publish_recovers_receipt) ... ok
+test_crash_before_publish_resumes_only_incomplete (test_core.CoreTests.test_crash_before_publish_resumes_only_incomplete) ... ok
+test_cycle_and_path_collisions_rejected (test_core.CoreTests.test_cycle_and_path_collisions_rejected) ... ok
+test_duplicate_key_json_blocks (test_core.CoreTests.test_duplicate_key_json_blocks) ... ok
+test_early_stop_retry_dependency_and_replay (test_core.CoreTests.test_early_stop_retry_dependency_and_replay) ... ok
+test_extra_schema_field_blocks (test_core.CoreTests.test_extra_schema_field_blocks) ... ok
+test_forbidden_output_has_no_effects (test_core.CoreTests.test_forbidden_output_has_no_effects) ... ok
+test_ground_truth_wrong_amount_rejected (test_core.CoreTests.test_ground_truth_wrong_amount_rejected) ... ok
+test_input_tamper_invalidates_cached_dependents (test_core.CoreTests.test_input_tamper_invalidates_cached_dependents) ... ok
+test_interrupted_effect_never_replayed (test_core.CoreTests.test_interrupted_effect_never_replayed) ... ok
+test_missing_or_changed_input_preflight_no_call (test_core.CoreTests.test_missing_or_changed_input_preflight_no_call) ... ok
+test_no_arbitrary_action_in_contract (test_core.CoreTests.test_no_arbitrary_action_in_contract) ... ok
+test_nonfinite_json_blocks (test_core.CoreTests.test_nonfinite_json_blocks) ... ok
+test_operator_requeue_cannot_override_hard_validation_failure (test_core.CoreTests.test_operator_requeue_cannot_override_hard_validation_failure) ... ok
+test_operator_requeue_preserves_pass_and_unskips_only_dependents (test_core.CoreTests.test_operator_requeue_preserves_pass_and_unskips_only_dependents) ... ok
+test_permission_gate_skips_only_dependents (test_core.CoreTests.test_permission_gate_skips_only_dependents) ... ok
+test_receipt_tamper_invalidates (test_core.CoreTests.test_receipt_tamper_invalidates) ... ok
+test_same_failure_twice_circuit_breaker (test_core.CoreTests.test_same_failure_twice_circuit_breaker) ... ok
+test_symlink_artifact_blocks_one_task_only (test_core.CoreTests.test_symlink_artifact_blocks_one_task_only) ... ok
+test_symlink_input_refused (test_core.CoreTests.test_symlink_input_refused) ... ok
+test_transient_retry_distinct_then_pass (test_core.CoreTests.test_transient_retry_distinct_then_pass) ... ok
+test_unapproved_action_never_published (test_core.CoreTests.test_unapproved_action_never_published) ... ok
+test_wrong_schema_blocks (test_core.CoreTests.test_wrong_schema_blocks) ... ok
+test_csrf_origin_host_and_path_refusal (test_gui.GuiTests.test_csrf_origin_host_and_path_refusal) ... ok
+test_gui_loopback_run_and_resume (test_gui.GuiTests.test_gui_loopback_run_and_resume) ... ok
+test_raw_editor_preserves_exact_numeric_enum (test_gui.GuiTests.test_raw_editor_preserves_exact_numeric_enum) ... ok
+test_untrusted_html_and_action_not_executed (test_gui.GuiTests.test_untrusted_html_and_action_not_executed) ... ok
+test_binary_float_api_refused (test_numeric_fidelity.NumericFidelityTests.test_binary_float_api_refused) ... ok
+test_decimal_canonical_roundtrip (test_numeric_fidelity.NumericFidelityTests.test_decimal_canonical_roundtrip) ... ok
+test_decimal_overflow_underflow_nonfinite_refused (test_numeric_fidelity.NumericFidelityTests.test_decimal_overflow_underflow_nonfinite_refused) ... ok
+test_integer_decimal_equal (test_numeric_fidelity.NumericFidelityTests.test_integer_decimal_equal) ... ok
+test_large_decimal_false_pass (test_numeric_fidelity.NumericFidelityTests.test_large_decimal_false_pass) ... ok
+test_legacy_checkpoint_refused (test_numeric_fidelity.NumericFidelityTests.test_legacy_checkpoint_refused) ... ok
+test_lossless_sum_valid (test_numeric_fidelity.NumericFidelityTests.test_lossless_sum_valid) ... ok
+test_replay_exact_numeric_plan_without_call (test_numeric_fidelity.NumericFidelityTests.test_replay_exact_numeric_plan_without_call) ... ok
+test_schema_numeric_enum_exact (test_numeric_fidelity.NumericFidelityTests.test_schema_numeric_enum_exact) ... ok
+test_small_decimal_sum (test_numeric_fidelity.NumericFidelityTests.test_small_decimal_sum) ... ok
+test_sum_precision_false_pass (test_numeric_fidelity.NumericFidelityTests.test_sum_precision_false_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 2.218s
+
+OK
