@@ -1,0 +1,9 @@
+{
+  "extract": [
+    {
+      "outputs": {
+        "result.json": "{\n  \"id\": \"DEMO-001\",\n  \"currency\": \"USD\",\n  \"date\": \"2026-12-01\",\n  \"total\": \"15.50\"\n}\n"
+      }
+    }
+  ]
+}
