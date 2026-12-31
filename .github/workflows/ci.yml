@@ -1,0 +1,23 @@
+name: Offline verification (candidate)
+on:
+  workflow_dispatch:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      # Official release v7.0.1; source pin verified, workflow run pending owner.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify local Python
+        run: python -c "import sys; assert sys.version_info >= (3, 10); print(sys.version)"
+      - name: Run offline tests
+        run: python -B -m unittest discover -s tests -v
