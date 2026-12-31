@@ -1,0 +1,41 @@
+{
+  "owner-gate": [
+    {
+      "blocked": "owner_permission_required"
+    },
+    {
+      "outputs": {
+        "receipt.json": "{\"approved\":true}"
+      }
+    }
+  ],
+  "dependent-install": [
+    {
+      "outputs": {
+        "install.json": "{\"installed\":true}"
+      }
+    }
+  ],
+  "clean": [
+    {
+      "outputs": {
+        "clean.json": "{\n  \"rows\": [\n    {\n      \"id\": 1,\n      \"category\": \"alpha\"\n    },\n    {\n      \"id\": 2,\n      \"category\": \"beta\"\n    },\n    {\n      \"id\": 3,\n      \"category\": \"alpha\"\n    }\n  ]\n}\n"
+      }
+    }
+  ],
+  "classify": [
+    null,
+    {
+      "outputs": {
+        "classify.json": "{\n  \"alpha\": 2,\n  \"beta\": 1\n}\n"
+      }
+    }
+  ],
+  "export": [
+    {
+      "outputs": {
+        "summary.csv": "id,count\nalpha,2\nbeta,1\n"
+      }
+    }
+  ]
+}
